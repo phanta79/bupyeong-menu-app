@@ -1,0 +1,137 @@
+/* src/App.css */
+html, body, #root {
+  height: auto !important;
+  min-height: 100%;
+  overflow: visible !important; 
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f8;
+  font-family: 'Pretendard', 'Malgun Gothic', sans-serif;
+}
+
+.app-container {
+  max-width: 480px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  min-height: 100vh;
+  overflow: visible !important; 
+  padding-bottom: 100px; 
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.header {
+  background-color: #2e7d32;
+  color: white;
+  padding: 16px;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+/* 탭 메뉴 디자인 */
+.tab-menu {
+  display: flex;
+  border-bottom: 1px solid #ddd;
+  background-color: #fff;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 15px 0;
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: #888;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+
+.tab-btn.active {
+  color: #2e7d32;
+  border-bottom: 3px solid #2e7d32;
+}
+
+.main-content {
+  padding: 20px;
+  overflow: visible !important; 
+}
+
+.menu-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 과거 식단 카드 사이 간격 띄우기 */
+.past-card {
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 1px dashed #ccc;
+}
+
+.week-title {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.menu-image {
+  width: 100%;
+  height: auto !important;
+  display: block; 
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.hint-text {
+  font-size: 13px;
+  color: #888;
+  margin-top: 15px;
+}
+
+.loading-text, .empty-text {
+  text-align: center;
+  color: #666;
+  margin-top: 50px;
+  line-height: 1.5;
+}
+
+/* 검색창 디자인 */
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #2e7d32;
+}
+
+.search-btn {
+  padding: 0 20px;
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.search-btn:active {
+  background-color: #1b5e20;
+}
